@@ -1,0 +1,5 @@
+# Third-party UI assets and generated bundles: exclude from GitHub language stats
+frontEnd/src/assets/** linguist-vendored
+frontEnd/src/scripts/** linguist-generated
+frontEnd/src/aurelia_project/** linguist-vendored
+frontEnd/src/typings/** linguist-vendored

@@ -185,6 +185,12 @@ The response holds the parameters that were used and a `dataSeries` array. Each 
 
 ---
 
+## 📄 License
+
+Distributed under the [MIT License](LICENSE). © 2020 Robson Ramos
+
+---
+
 <div align="center">
 
 Made with ☕ by [Robson Ramos](https://github.com/RobsonRamos) · If this project helped you, consider giving it a ⭐
